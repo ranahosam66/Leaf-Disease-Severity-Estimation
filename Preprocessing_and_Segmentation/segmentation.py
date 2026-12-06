@@ -1,7 +1,7 @@
 import cv2
 import numpy as np
 
-from preprocessing import validate_image
+from preprocessing_final import validate_image
 
 
 # 1. Leaf Segmentation using Thresholding
